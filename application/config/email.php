@@ -2,7 +2,7 @@
 defined('BASEPATH') or exit('No direct script access allowed');
 
 $config['protocol']    = 'smtp';
-$config['smtp_host']   = 'mail.leaforaagro.com'; 
+$config['smtp_host']   = 'ns3.rumahweb.net';
 $config['smtp_port']   = 465;
 $config['smtp_user']   = 'marketing@leaforaagro.com';
 $config['smtp_pass']   = '@marketingleafora123';

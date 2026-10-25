@@ -10,7 +10,7 @@
 				$secondary_label = 'Send Inquiry';
 
 				if ($index === 0) {
-					$primary_label = 'View Products';
+					$primary_label = 'View Product';
 					$secondary_label = 'Contact Us';
 				} elseif ($index === 2) {
 					$primary_label = 'Our Services';
@@ -106,7 +106,7 @@
 					<h2 class="text-uppercase fw-bold mb-3">Leafora Agro Industri</h2>
 					<p class="text-muted mb-0">
 						Integrated Solutions for Modern Hydroponics and Agricultural Supplies.
-						An Indonesia-based agri-business dedicated to the modern farming ecosystem. We produce premium hydroponic vegetables, distribute professional farming equipment, and manage the sourcing of imported raw materials to ensure high-quality inputs for the national agricultural industry.
+						An Indonesia based agri-business dedicated to the modern farming ecosystem. We produce premium hydroponic vegetables, distribute professional farming equipment, and manage the sourcing of imported raw materials to ensure high-quality inputs for the national agricultural industry.
 
 					</p>
 				</div>
