@@ -37,7 +37,7 @@
 		<div class="row align-items-center gy-4">
 			<div class="col-lg-5">
 				<div class="img-wrapper">
-					<img src="<?= base_url('assets/img/bg3.png') ?>" alt="Leafora Agro Industri" class="img-fluid rounded shadow-sm" style="width:100%; max-height: 460px; object-fit: contain; background:#fff; padding:40px;">
+					<img loading="lazy" decoding="async" src="<?= base_url('assets/img/bg3.png') ?>" alt="Leafora Agro Industri" class="img-fluid rounded shadow-sm" style="width:100%; max-height: 460px; object-fit: contain; background:#fff; padding:40px;">
 				</div>
 			</div>
 

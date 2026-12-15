@@ -101,7 +101,7 @@
 			<div class="col-lg-9">
 				<div class="section-intro-card mx-auto">
 					<div class="section-mini-logo mb-3">
-						<img src="<?= base_url('assets/img/logoagro.jpg') ?>" alt="Leafora Agro Industri" style="max-width: 72px;" class="rounded-circle shadow-sm">
+						<img loading="lazy" decoding="async" src="<?= base_url('assets/img/logoagro.jpg') ?>" alt="Leafora Agro Industri" style="max-width: 72px;" class="rounded-circle shadow-sm">
 					</div>
 					<h2 class="text-uppercase fw-bold mb-3">Leafora Agro Industri</h2>
 					<p class="text-muted mb-0">
@@ -364,7 +364,7 @@
 			<div class="col-lg-10">
 				<div class="cta-modern-box text-center">
 					<div class="section-mini-logo mb-3">
-						<img src="<?= base_url('assets/img/logoagro.jpg') ?>" alt="Leafora Agro Industri" style="max-width: 78px;" class="rounded-circle shadow-sm">
+						<img loading="lazy" decoding="async" src="<?= base_url('assets/img/logoagro.jpg') ?>" alt="Leafora Agro Industri" style="max-width: 78px;" class="rounded-circle shadow-sm">
 					</div>
 
 					<h2 class="fw-bold mb-3">Contact Us for Modern Agricultural Solutions</h2>

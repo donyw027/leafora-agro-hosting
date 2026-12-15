@@ -22,7 +22,7 @@
 							<h5 class="card-title text-center"><?= $p['nama_produk'] ?></h5>
 						</div>
 						<div class="card-body text-center leafora-product-card-body">
-							<img
+							<img loading="lazy" decoding="async"
 								src="<?= base_url('uploads/produk/' . $p['foto']) ?>"
 								class="img-fluid product-thumb mb-3"
 								alt=""

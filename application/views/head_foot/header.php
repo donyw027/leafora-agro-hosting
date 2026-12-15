@@ -17,6 +17,8 @@
 	<link rel="icon" href="<?= base_url('assets/img/logo.jpg') ?>">
 
 	<!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css?family=Poppins:200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap" rel="stylesheet">
 
 	<!-- Frontend Bootstrap CSS -->
@@ -36,7 +38,7 @@
 	<link rel="stylesheet" href="<?= base_url('assets/style.css') ?>">
 	<link rel="stylesheet" href="<?= base_url('assets/css/responsive.css') ?>">
 	<link rel="stylesheet" href="<?= base_url('assets/css/frontend-fixes.css') ?>">
-	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 
 	<style>
 		.capacity-section {
@@ -82,12 +84,7 @@
 
 <body class="frontend-site">
 
-	<!-- Preloader -->
-	<div id="preloader-logo">
-		<div class="logo-wrapper">
-			<img src="<?= base_url('assets/img/logo4.jpg') ?>" alt="Leafora Agro Industri" />
-		</div>
-	</div>
+	<!-- Preloader disabled: render content immediately. -->
 
 	<!-- Header Area -->
 	<!-- Header Area -->

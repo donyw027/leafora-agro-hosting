@@ -28,7 +28,6 @@ class Welcome extends CI_Controller
 		parent::__construct();
 		$this->load->model('Admin_model', 'admin');
 		$this->load->library('form_validation');
-		$this->load->model('Blog_model', 'blog');
 		$this->load->helper(['url', 'text', 'security']);
 
 		// Cek jika tidak ada bahasa tersimpan, default ke indonesian
@@ -210,6 +209,7 @@ class Welcome extends CI_Controller
 
 	public function blog()
 	{
+		$this->load->model('Blog_model', 'blog');
 		$data['title'] = 'Blog | Leafora Agro Industri ';
 		$data['posts'] = $this->blog->get_published(20, 0);
 		$data['recent_posts'] = $this->blog->get_recent(5);
@@ -222,6 +222,7 @@ class Welcome extends CI_Controller
 
 	public function singleblog($slug = null)
 	{
+		$this->load->model('Blog_model', 'blog');
 		if (!$slug || !($post = $this->blog->find_by_slug($slug))) {
 			show_404();
 		}

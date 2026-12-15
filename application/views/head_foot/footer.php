@@ -115,59 +115,49 @@
 <!--/ End Footer Area -->
 <!--/ End Footer Area -->
 
-<!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> -->
 
 <!-- jquery Min JS -->
-<script src="<?= base_url('assets/js/jquery.min.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/jquery.min.js') ?>"></script>
 <!-- jquery Migrate JS -->
-<script src="<?= base_url('assets/js/jquery-migrate-3.0.0.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/jquery-migrate-3.0.0.js') ?>"></script>
 <!-- jquery Ui JS -->
-<script src="<?= base_url('assets/js/jquery-ui.min.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/jquery-ui.min.js') ?>"></script>
 <!-- Easing JS -->
-<script src="<?= base_url('assets/js/easing.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/easing.js') ?>"></script>
 <!-- Color JS -->
-<script src="<?= base_url('assets/js/colors.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/colors.js') ?>"></script>
 <!-- Popper JS -->
-<script src="<?= base_url('assets/js/popper.min.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/popper.min.js') ?>"></script>
 <!-- Bootstrap Datepicker JS -->
-<script src="<?= base_url('assets/js/bootstrap-datepicker.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/bootstrap-datepicker.js') ?>"></script>
 <!-- Jquery Nav JS -->
-<script src="<?= base_url('assets/js/jquery.nav.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/jquery.nav.js') ?>"></script>
 <!-- Slicknav JS -->
-<script src="<?= base_url('assets/js/slicknav.min.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/slicknav.min.js') ?>"></script>
 <!-- ScrollUp JS -->
-<script src="<?= base_url('assets/js/jquery.scrollUp.min.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/jquery.scrollUp.min.js') ?>"></script>
 <!-- Niceselect JS -->
-<script src="<?= base_url('assets/js/niceselect.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/niceselect.js') ?>"></script>
 <!-- Tilt Jquery JS -->
-<script src="<?= base_url('assets/js/tilt.jquery.min.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/tilt.jquery.min.js') ?>"></script>
 <!-- Owl Carousel JS -->
-<script src="<?= base_url('assets/js/owl-carousel.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/owl-carousel.js') ?>"></script>
 <!-- counterup JS -->
-<script src="<?= base_url('assets/js/jquery.counterup.min.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/jquery.counterup.min.js') ?>"></script>
 <!-- Steller JS -->
-<script src="<?= base_url('assets/js/steller.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/steller.js') ?>"></script>
 <!-- Wow JS -->
-<script src="<?= base_url('assets/js/wow.min.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/wow.min.js') ?>"></script>
 <!-- Magnific Popup JS -->
-<script src="<?= base_url('assets/js/jquery.magnific-popup.min.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/jquery.magnific-popup.min.js') ?>"></script>
 <!-- Counter Up CDN JS -->
-<script src="http://cdnjs.cloudflare.com/ajax/libs/waypoints/2.0.3/waypoints.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/2.0.3/waypoints.min.js"></script>
 <!-- Bootstrap JS -->
-<script src="<?= base_url('assets/js/bootstrap.min.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/bootstrap.min.js') ?>"></script>
 <!-- Main JS -->
-<script src="<?= base_url('assets/js/main.js') ?>"></script>
+<script defer src="<?= base_url('assets/js/main.js') ?>"></script>
 
-<script>
-	window.addEventListener("load", function() {
-		setTimeout(function() {
-			const preloader = document.getElementById("preloader-logo");
-			preloader.style.opacity = "0";
-			preloader.style.visibility = "hidden";
-			preloader.style.transition = "all 0.4s ease";
-		}, 500); // delay 500ms
-	});
-</script>
+
 
 
 
